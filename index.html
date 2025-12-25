@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>khusanov</title>
+<style>
+body { font-family: Arial; font-size: 13px; }
+.wrapper { width: 800px; margin: auto; }
+
+table { width: 100%; border-collapse: collapse; }
+td { padding: 4px; vertical-align: middle; }
+
+.text {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #000;
+  outline: none;
+}
+
+.section { font-weight: bold; margin-top: 12px; }
+.gray { background: #eee; padding: 8px; }
+.small { font-size: 11px; }
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+<h2>Application Form</h2>
+
+<div class="section">General Questions</div>
+
+<table>
+<tr>
+<td width="200">Proposed Insured's Name:</td>
+<td colspan="5">
+<input type="text" class="text">
+</td>
+</tr>
+
+<tr>
+<td>Birth Date:</td>
+<td>
+<input type="date" class="text">
+</td>
+
+<td>Gender:</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+</td>
+
+<td>Passport no:</td>
+<td>
+<input type="text" class="text">
+</td>
+</tr>
+
+<tr>
+<td>Address:</td>
+<td colspan="5">
+<input type="text" class="text">
+</td>
+</tr>
+
+<tr>
+<td>Phone Number:</td>
+<td>
+<input type="text" class="text">
+</td>
+
+<td>Email Address:</td>
+<td>
+<input type="text" class="text">
+</td>
+
+<td>ID Number:</td>
+<td>
+<input type="text" class="text">
+</td>
+</tr>
+
+<tr>
+<td>Social Security Number:</td>
+<td>
+<input type="text" class="text">
+</td>
+
+<td>Status:</td>
+<td colspan="3">
+<input type="radio" name="status"> Single
+<input type="radio" name="status"> Married
+<input type="radio" name="status"> Divorced
+<input type="radio" name="status"> Others
+</td>
+</tr>
+
+<tr>
+<td>Occupation:</td>
+<td>
+<input type="text" class="text">
+</td>
+
+<td>Are you a retiree?</td>
+<td colspan="3">
+<input type="radio" name="retiree"> Yes
+<input type="radio" name="retiree"> No
+</td>
+</tr>
+</table>
+
+<br>
+
+<div class="section">Personal Details</div>
+
+<table>
+<tr>
+<td width="200">Name of Beneficiary:</td>
+<td colspan="5">
+<input type="text" class="text">
+</td>
+</tr>
+
+<tr>
+<td>Bank Account (ID for confirmation only):</td>
+<td colspan="5">
+<input type="text" class="text">
+</td>
+</tr>
+
+<tr>
+<td>Name and Address of beneficiary's bank:</td>
+<td colspan="5">
+<input type="text" class="text">
+</td>
+</tr>
+</table>
+
+<br>
+
+<table>
+<tr>
+<td>Employee:</td>
+<td><input type="radio" name="emp"> Yes <input type="radio" name="emp"> No</td>
+<td>Spouse:</td>
+<td><input type="radio" name="sp"> Yes <input type="radio" name="sp"> No</td>
+<td>Children:</td>
+<td><input type="radio" name="ch"> Yes <input type="radio" name="ch"> No</td>
+</tr>
+</table>
+
+<br>
+
+<table>
+<tr>
+<td class="gray" width="50%">
+<input type="radio" name="plan"> <b>PLAN A</b><br>
+Starting from $25 per week*<br>
+<span class="small">(prices excl. VAT, activation fees apply)</span>
+</td>
+
+<td class="gray" width="50%">
+<input type="radio" name="plan"> <b>PLAN B <span style="color:red;">JOIN NOW!</span></b><br>
+Starting from THB $21 per week*<br>
+<span class="small">(prices excl. VAT)</span>
+</td>
+</tr>
+</table>
+
+<br>
+
+<div class="section">The Policy</div>
+
+<table>
+<tr>
+<td>Units:</td>
+<td><input type="text" class="text"></td>
+<td>Annual Premium:</td>
+<td><input type="text" class="text"></td>
+</tr>
+
+<tr>
+<td>Payment Mode:</td>
+<td colspan="3">
+<input type="radio" name="pay"> Annual
+<input type="radio" name="pay"> Semi-Annual
+<input type="radio" name="pay"> Monthly PAT
+</td>
+</tr>
+
+<tr>
+<td>Cash with Application:</td>
+<td><input type="text" class="text"></td>
+<td>Planned Modal Premium:</td>
+<td><input type="text" class="text"></td>
+</tr>
+</table>
+
+<br>
+
+<table>
+<tr class="gray">
+<td width="60%" class="small">
+Improvement should be measured regularly and assessed in order
+for you to know what's beneficial and what is not.
+</td>
+<td width="20%">Signature: <input type="text" class="text"></td>
+<td width="20%">Date: <input type="date" class="text"></td>
+</tr>
+</table>
+
+</div>
+</body>
+</html>
